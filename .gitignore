@@ -1,0 +1,20 @@
+# default for ruby projects
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/rdoc/
+.DS_Store
+/.byebug_history
+/.env
+/.env*
+/.bundle
+/vendor/bundle
+
+# Ignore all logfiles and tempfiles.
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
